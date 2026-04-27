@@ -1,0 +1,44 @@
+{
+  "name": "@baryonlabs/chaltteok-app-mcp",
+  "version": "0.1.0",
+  "description": "찰떡AI MCP 작업 지휘자 — 외부 AI 에이전트(Codex/Claude)를 안전 모드 액션 계획으로 통합 (Rust crate + npm 동시 배포)",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "example": "node examples/basic.js"
+  },
+  "keywords": [
+    "mcp",
+    "ai-agent",
+    "codex",
+    "claude",
+    "tauri",
+    "anthropic",
+    "openai",
+    "conductor"
+  ],
+  "author": "Baryon Labs <Ai.apps.baryon@gmail.com>",
+  "contributors": [
+    "Sungwoo Hong <hongbuzz@gmail.com>"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/baryonlabs/chaltteok-app-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baryonlabs/chaltteok-app-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/baryonlabs/chaltteok-app-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

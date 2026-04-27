@@ -7,9 +7,33 @@
 
 ## 무엇인가
 
-찰떡AI 의 [`tauri-app/src-tauri/src/mcp.rs`](https://github.com/baryonlabs/win-ai-app/blob/main/tauri-app/src-tauri/src/mcp.rs) 모듈을 독립 crate 로 분리한 것입니다.
-호스트 앱이 trait 인터페이스 (저장소·로그) 만 구현하면, 사용자 텍스트를 분석해
+찰떡AI 의 [`tauri-app/src-tauri/src/mcp.rs`](https://github.com/baryonlabs/win-ai-app/blob/main/tauri-app/src-tauri/src/mcp.rs) 모듈을 독립 패키지로 분리한 것입니다.
+**Rust crate (Cargo) + npm 패키지 동시 배포** — 같은 로직을 두 생태계에서 동일하게 사용 가능.
+
+호스트 앱이 인터페이스 (저장소·로그) 만 구현하면, 사용자 텍스트를 분석해
 **외부 AI 에이전트 라우팅 + UI 액션 + 산출물 후보 + 지식맵 노드/엣지 갱신** 을 한 번에 만들어줍니다.
+
+## 한 줄 설치
+
+### npm (Node.js / Tauri renderer / Electron 등)
+
+```bash
+npm install github:baryonlabs/chaltteok-app-mcp
+```
+
+### Cargo (Rust / Tauri backend)
+
+```bash
+cargo add --git https://github.com/baryonlabs/chaltteok-app-mcp
+```
+
+특정 버전 고정:
+```bash
+npm install github:baryonlabs/chaltteok-app-mcp#v0.1.0
+cargo add --git https://github.com/baryonlabs/chaltteok-app-mcp --tag v0.1.0
+```
+
+**crates.io / npm registry publish 안 함** — git URL 만으로 모든 기능 사용 가능.
 
 ## 설계 원칙
 
