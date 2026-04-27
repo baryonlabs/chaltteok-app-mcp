@@ -1,0 +1,30 @@
+[package]
+name = "chaltteok-app-mcp"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["Baryon Labs <Ai.apps.baryon@gmail.com>", "Sungwoo Hong <hongbuzz@gmail.com>"]
+description = "찰떡AI MCP 작업 지휘자 — 외부 AI 에이전트(Codex/Claude)를 안전 모드 액션 계획으로 통합"
+homepage = "https://github.com/baryonlabs/chaltteok-app-mcp"
+repository = "https://github.com/baryonlabs/chaltteok-app-mcp"
+license = "MIT"
+readme = "README.md"
+keywords = ["mcp", "ai-agent", "codex", "claude", "tauri"]
+categories = ["api-bindings", "development-tools"]
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+
+[dev-dependencies]
+serde_json = "1"
+
+[lib]
+name = "chaltteok_app_mcp"
+path = "src/lib.rs"
+
+[[example]]
+name = "basic"
+path = "examples/basic.rs"
