@@ -35,18 +35,22 @@ winget install OpenJS.NodeJS.LTS
 
 ## 사용
 
-### 1. Cargo.toml 에 추가
+### 한 줄 설치 (git URL — npm 의 `npm install github:user/repo` 와 동일)
 
-```toml
-[dependencies]
-chaltteok-app-mcp = "0.1"
+```bash
+cargo add --git https://github.com/baryonlabs/chaltteok-app-mcp
 ```
 
-(crates.io 배포 전에는 git dependency 로):
+Cargo.toml 에 자동 추가됩니다. **crates.io publish 불필요** — git URL 만으로 모든 기능 사용 가능.
+
+### 또는 Cargo.toml 에 직접
 
 ```toml
 [dependencies]
 chaltteok-app-mcp = { git = "https://github.com/baryonlabs/chaltteok-app-mcp" }
+
+# 특정 태그 / 커밋 / 브랜치 고정 권장 (재현성)
+chaltteok-app-mcp = { git = "https://github.com/baryonlabs/chaltteok-app-mcp", tag = "v0.1.0" }
 ```
 
 ### 2. 호스트 앱이 trait 구현
